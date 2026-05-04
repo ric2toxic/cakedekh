@@ -1,0 +1,14 @@
+
+
+.fontSizeFoot{font-size: 30px; padding: 1rem 1.10rem !important;}
+
+ @media only screen and (max-width: 600px) {
+
+  footer{
+    width:100%;
+    position: fixed;
+    left: 0;
+    bottom: -1px; 
+    z-index: 1111;
+}
+}

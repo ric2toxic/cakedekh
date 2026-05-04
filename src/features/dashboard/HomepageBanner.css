@@ -1,0 +1,15 @@
+
+.roundedHpB1rem{border-radius: 1rem!important;}
+@media only screen and (max-width: 600px) {
+
+  
+  /* .hideMorethan2:nth-child(3){
+    display:none !important;
+ } */
+  .hideMorethan2:nth-of-type(3){
+    display:none !important;
+ }
+ .hideMorethan2:nth-of-type(4){
+  display:none !important;
+}
+}

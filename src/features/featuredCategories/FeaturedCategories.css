@@ -1,0 +1,110 @@
+
+.banerHeight{
+  height: 30rem;;
+}
+/* @media (min-height: 700px) {
+    .banerHeight{
+        height: 30vh;
+    }
+  } */
+
+  .title-small-mbw{font-size:1.25rem;font-weight:400;display:block}
+
+  .tracking-tighter{letter-spacing:-.05em!important}
+
+  .round-title{overflow: hidden;
+    display: inline-block;
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: 1px; text-decoration: none;
+}
+  .round-title-btn {
+    display: inline-block;
+    font-weight: 500;
+    line-height: 1;
+    /* color: #111827; */
+    color: #6b7280!important;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    background-color: transparent;
+    border: 1px solid transparent;
+    font-size: 1.2rem;
+    border-radius: 0;
+    transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+}
+
+.mb-round-cad{
+  padding: 0;
+}
+
+.mb-round-cad .swiper-button-prev, .mb-round-cad .swiper-button-next{
+  width: 40px;
+    height: 70px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    background-color: #111827;
+    color: #f6f7f9;
+    top:33%;
+}
+.mb-round-cad .swiper-button-prev, .desktp-cad-v .swiper-button-prev{
+  left: 0px;
+}
+.mb-round-cad .swiper-button-next, .desktp-cad-v .swiper-button-next{
+  right: 0px;
+}
+
+.mb-round-cad .swiper-wrapper{
+    margin-right: 2rem!important;
+    margin-left: 2rem!important;
+}
+
+.desktp-cad-v .swiper-wrapper{
+  margin-right: 2rem!important;
+  margin-left: 2rem!important;
+}
+
+.desktp-cad-v .swiper-button-prev, .desktp-cad-v .swiper-button-next{
+  width: 40px;
+    height: 70px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    background-color: #111827;
+    color: #f6f7f9;
+    top:33%;
+}
+
+.desktp-cad-v .swiper-button-disabled, .mb-round-cad .swiper-button-disabled{
+  pointer-events: auto !important;
+}
+
+  @media only screen and (max-width: 600px) {
+    .banerHeight{
+      height: 20rem;
+    }
+  }
+
+  /* .swiper-button-next, .swiper-button-prev {
+    position: absolute;
+    top: 50%;
+    width: calc(var(--swiper-navigation-size)/44*27);
+    height: var(--swiper-navigation-size);
+    margin-top: calc(var(--swiper-navigation-size)*-1/2);
+    z-index: 10;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--swiper-navigation-color,var(--swiper-theme-color));
+} */

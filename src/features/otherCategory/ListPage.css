@@ -1,0 +1,7 @@
+.w-70{width:70%;}
+.w-35{width:35%;}
+.textListOthrDot {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

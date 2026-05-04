@@ -1,0 +1,15 @@
+
+.banerHeight{
+  height: 30rem;;
+}
+/* @media (min-height: 700px) {
+    .banerHeight{
+        height: 30vh;
+    }
+  } */
+
+  @media only screen and (max-width: 600px) {
+    .banerHeight{
+      height: 20rem;
+    }
+  }

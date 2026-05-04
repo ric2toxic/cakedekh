@@ -1,0 +1,12 @@
+.proDetailSwiper{max-height: 37rem; width: 70%;}
+.proDetailSwiper img {width: 100%;}
+.proDetailSwiperSwipe{max-height: 10rem;}
+.proDetailSwiperSwipe img {width: 100%;}
+
+@media only screen and (max-width: 600px) {
+    .sticky-banner {
+      padding-top: 6rem;
+      padding-bottom: 6rem;
+    }
+    
+  }

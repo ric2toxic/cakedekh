@@ -1,0 +1,99 @@
+/*======= confirm popup box css======*/
+
+
+.modal-header.popupMbImg {
+    padding: 0px 0px;
+  }
+  .mbIngtitle {
+    font-size: 1rem;
+    padding: 5px 0px 1px 0px;
+    color: #6b7280;
+    width: 100%;
+  }
+  .modal-header.popupMbImg button.close {
+    top: 3px;
+    position: relative;
+  }
+  .modal-header.popupMbImg button:focus {
+    outline: 1px dotted;
+    outline: 0px auto -webkit-focus-ring-color;
+  }
+
+.fade.areusuredelmbox.modal.show .modal-dialog {
+    width: 100%;
+}
+.productMobileImgPopup {
+   z-index: 99999;
+}
+.areusuredelmboxF.modal-footer {
+    padding: 5px 15px;
+}
+
+.productMobileImgPopup .modal-body{height: 85vh; padding:0 1rem; background-color: #fff;}
+.modelClose{font-size: 40px;
+    padding: 1rem 1rem !important;}
+button.confirpopupcancelbtn.btn.btn-secondary {
+    background-color: #f2f2f2;
+    color: #636363;
+    border: 1px solid #ddd;
+    padding: 7px 20px;
+    border-radius: 18px;
+    font-size: 12px;
+    font-weight: 500;
+}
+button.confirpopupdelbtn.btn.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+    border: 1px solid #dc3545;
+    padding: 7px 20px;
+    border-radius: 18px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.mbMainDivPopup {
+  height: 80vh;
+}
+
+.mbMainDivPopup > .mySwiper2{
+    height: 40rem;
+  }
+
+  .secondSliderBottom{bottom: 0; position: absolute;}
+
+
+  .productMobileImgPopup.modal {height: 100vh !important;}
+
+  .fade.areusuredelmbox.modal.show .vh-0{height: 0vh;}
+@media only screen and (max-width: 767px){
+    .fade.areusuredelmbox.modal.show .modal-dialog {
+        width: 100%;
+        margin: 0px;
+    }
+    .mbMainDivPopup {
+      height: 78vh;
+    }
+    .mbMainDivPopup > .mySwiper2{height: 75vh;}
+
+    /* .fade.areusuredelmbox.modal.show .modal-content {
+        height: 100vh;
+    } */
+    /* .proDetailSwiperSliderMbPopUp */
+}
+@media only screen and (max-height: 670px){
+  .fade.areusuredelmbox.modal.show .modal-dialog {
+      width: 100%;
+      margin: 0px;
+  }
+  .mbMainDivPopup {
+    height: 73vh;
+  }
+  .mbMainDivPopup > .mySwiper2 {
+    height: 67vh;
+}
+.productMobileImgPopup .modal-body{height: 83vh;}
+
+  /* .fade.areusuredelmbox.modal.show .modal-content {
+      height: 100vh;
+  } */
+}

@@ -1,0 +1,145 @@
+/* .product.loadbar {
+    animation-duration: .8s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-name: contentLoader;
+    animation-timing-function: linear;
+    background: #f6f7f8;
+    background: linear-gradient(to right,#eee 8%,#ddd 18%,#eee 33%);
+    background-size: 1000px 104px;
+    height: 70px;
+    position: relative;
+    overflow: hidden;
+    width: 100px;
+    margin-left: 20px;
+    float: left;
+} */
+
+.productCadLoaderImg{
+    background: rgb(167, 146, 146);
+    animation-duration: .8s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-name: contentLoader;
+    animation-timing-function: linear;
+    display: inline-block;
+}
+.productCadLoaderImgAnimation{
+    animation-duration: .8s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-name: contentLoader;
+    animation-timing-function: linear;
+    background: linear-gradient(to right,#eee 8%,#ddd 18%,#eee 33%);
+    background-size: 1000px 104px;
+    width: 100px;
+}
+
+.card-loader {
+    position: relative;
+    border-radius: 2px;
+    margin-bottom: 0;
+  }
+  .card-loader:only-child {
+    margin-top: 0;
+  }
+  .card-loader:before {
+    content: '';
+    display: block;
+    background-color: rgb(238, 238, 238);
+    box-shadow: -68px -98px 0 -48px #ededed, -50px 110px 0 -48px #ededed;
+  }
+  .card-loader:after {
+    content: '';
+    background-color:#f6f7f8;
+    position: absolute;
+    top: 0;
+    left: 0;
+    animation-duration: 1.4s;
+    animation-iteration-count: infinite;
+    animation-name: loader-animate;
+    animation-timing-function: linear;
+    background: -webkit-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0) 81%);
+    background: -o-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0) 81%);
+    background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0) 81%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#00ffffff', endColorstr='#00ffffff',GradientType=1 );
+  }
+
+  .cardLoaderTopMsg:before {
+    height: 1.7rem;
+  }
+  .cardLoaderTopMsg:after {
+    width: 75%;
+    height: 1.7rem;
+    }
+  
+@keyframes loader-animate {
+    0% {
+      transform: translate3d(-100%, 0, 0);
+    }
+    100% {
+      transform: translate3d(100%, 0, 0);
+    }
+}
+.productListContainer{
+    height: 30rem;
+}
+
+.productQuickAddLoader {
+width: 100%;
+background: rgba(238, 238, 238, 0.876);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.productQuickAddCardLoader:before {
+    height: 3.7rem;
+    background: hsla(0,0%,100%,.8);
+}
+.productQuickAddCardLoader:after {
+    background-color: rgba(238, 238, 238, 0.876);
+    width: 100%;
+    height: 3.7rem;
+}
+
+.productTileLoader {
+  background-color: rgba(238, 238, 238, 0.876);
+  position: relative;
+}
+.productTileLoader:before {
+  content: '';
+  height: 1.5rem;
+  display: block;
+  background-color: rgba(238, 238, 238, 0.876);
+  box-shadow: -68px -98px 0 -48px #ededed, -50px 110px 0 -48px #ededed;
+}
+.productTileLoader:after {
+  content: '';
+  background-color: #333;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation-duration: 1.4s;
+  animation-iteration-count: infinite;
+  animation-name: loader-animate;
+  animation-timing-function: linear;
+  background: -webkit-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0) 81%);
+  background: -o-linear-gradient(left, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0) 81%);
+  background: linear-gradient(to right, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0) 81%);
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#00ffffff', endColorstr='#00ffffff',GradientType=1 );
+}
+
+.productTileLoaderSmall:before {
+    height: 1rem !important;
+}
+.productTileLoaderSmall{
+    margin-top: .5rem;
+}
+
+@media (min-height: 700px) {
+    .productListContainer{
+        height: 20rem;
+    }
+  }
